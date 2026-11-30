@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1038993297427",
+    "firebase_url": "https://aurevo-8a599-default-rtdb.firebaseio.com",
+    "project_id": "aurevo-8a599",
+    "storage_bucket": "aurevo-8a599.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038993297427:android:09e06b0c3c71d09443efe6",
+        "android_client_info": {
+          "package_name": "com.aurevo.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1038993297427-tb4fagh6a64kfj35e874bap6663ledun.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3SyAizd-vGnWmqzYiUEXxN81r-5DXIb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1038993297427-tb4fagh6a64kfj35e874bap6663ledun.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
